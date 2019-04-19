@@ -1,4 +1,4 @@
-My note: https://terryl.in/en/get-github-account-back/
+Mynote: [Get GitHub Account Back Even Lose 2FA Devcie and Recovery Codes](https://terryl.in/en/get-github-account-back/)
 
 Last week is a tough time of my life.
 
