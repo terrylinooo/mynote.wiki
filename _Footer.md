@@ -1,0 +1,1 @@
+Copyright (c) [Terry L.](https://terryl.in/) All rights reserved.
